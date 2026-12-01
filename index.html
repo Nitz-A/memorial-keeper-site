@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memorial Keeper</title>
+<style>
+  :root { color-scheme: light dark; --text: #1f2328; --muted: #57606a; --bg: #ffffff; --link: #0b57d0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --text: #e6edf3; --muted: #9da7b3; --bg: #0d1117; --link: #7cacf8; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+  h1 { font-size: 2rem; margin: 0 0 .25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  .lead { color: var(--muted); margin-top: 0; }
+  a { color: var(--link); }
+  footer { margin-top: 3rem; color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Memorial Keeper</h1>
+  <p class="lead">A phone app that scans a family's photo albums, loose prints and
+  handwritten recipe books, and keeps the scans in the family's own Google Drive.
+  It is still being built.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Scans album pages through their plastic, removing the glare, and cuts
+      each page into its separate photos.</li>
+    <li>Scans loose prints and handwritten recipe pages.</li>
+    <li>Files each photo and page into a collection, and uploads it to a folder in
+      your own Google Drive.</li>
+    <li>Shares a collection's folder with family members by email, so they can
+      see it in Google Drive without installing anything.</li>
+  </ul>
+
+  <h2>Your photos stay yours</h2>
+  <p>The app talks only to Google's sign-in and Google Drive. It has no server
+  of its own, and the studio that builds it never sees your photos. The app can
+  reach only the files it creates in your Drive, never the rest of it.</p>
+
+  <p><a href="privacy.html">Privacy policy</a></p>
+
+  <footer>
+    <p>Questions: <a href="mailto:casa.for.apps@gmail.com">casa.for.apps@gmail.com</a></p>
+  </footer>
+</main>
+</body>
+</html>
